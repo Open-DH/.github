@@ -53,3 +53,5 @@ agreement, and you keep the copyright in your work.
 
 <sub>OpenDH is an independent project. It is not affiliated with or endorsed by Hyundai, Genesis,
 Apple or CarlinKit. Their names and trademarks belong to their owners.</sub>
+
+<sub>Created and maintained by [Adnan Oudeh](https://github.com/add99o).</sub>
